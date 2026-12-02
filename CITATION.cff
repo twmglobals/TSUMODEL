@@ -1,0 +1,34 @@
+cff-version: 1.2.0
+message: "If you use TSUMODEL, please cite it as below."
+type: software
+title: "TSUMODEL: data-aware tsunami modelling software (Free edition)"
+version: "1.0.0"
+date-released: "2026-12-02"
+doi: 10.5281/zenodo.24744518
+authors:
+  - family-names: "Khan"
+    given-names: "Afzal"
+    orcid: "https://orcid.org/0000-0001-8844-122X"
+keywords:
+  - tsunami modelling
+  - tsunami propagation
+  - shallow-water equations
+  - Okada model
+  - seafloor deformation
+  - tsunami travel time
+  - DART
+  - capability report
+  - bathymetry
+  - coastal hazards
+  - natural hazards
+  - WebGPU
+license: CC-BY-ND-4.0
+url: "https://doi.org/10.5281/zenodo.24744518"
+repository-code: "https://github.com/twmglobals/TSUMODEL"
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.24744518
+    description: "Concept DOI for all versions of TSUMODEL"
+  - type: doi
+    value: 10.5281/zenodo.24744521
+    description: "DOI of version 1.0.0"
